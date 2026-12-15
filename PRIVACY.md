@@ -1,6 +1,6 @@
 # Laptop Notch — Privacy Policy
 
-_Last updated: November 6, 2026_
+_Last updated: December 15, 2026_
 
 Laptop Notch ("the app") runs on your computer. It has **no accounts, no analytics, no ads and
 no tracking**, and the developer does not collect, receive or store any of your data.
@@ -19,7 +19,17 @@ Everything below is read and shown **on your device only** and is never sent to 
   video's ID. "Continue watching" remembers up to 3 videos you closed midway, for 7 days, in a
   local file; turning it off deletes the list.
 - **Screenshots** you take with the Shelf's Screenshot button, and (only if you turn it on)
-  new files in your Pictures › Screenshots folder — added to the shelf on your device.
+  new files in your Pictures › Screenshots folder — added to the shelf on your device. Clicking
+  a screenshot's message opens that picture in Windows' Snipping Tool.
+- **Camera** (Windows, only when you open the camera check) — a live preview so you can check
+  yourself before a call. Nothing is recorded, saved or sent, and the camera turns off when you
+  leave the preview. The microphone is not used.
+- **Text in a screen capture** (Windows, only when you choose "Copy text") — the part of the
+  screen you select is read on your device by Windows' own text recognition, and the text is put
+  on your clipboard. The app keeps neither the picture nor the text, except in its clipboard
+  history if you have that turned on.
+- **Your note** (Notes page, off by default) — saved in a local file on your device.
+- **Caps Lock** (Windows) — only whether it is on or off. The app does not record what you type.
 - **Network status** — whether you're online, and the names of VPN connections, to tell you
   when the connection or a VPN drops.
 - **Calendar** events from calendar links you add in Settings — used for meeting reminders.
