@@ -34,7 +34,7 @@ Everything below is read and shown **on your device only** and is never sent to 
   when the connection or a VPN drops.
 - **Calendar** events from calendar links you add in Settings — used for meeting reminders.
 - **Files** you drop on the shelf — the app keeps a reference, not a copy elsewhere.
-- **Files sent to or from your phone** (Windows, only when you open "Phone" on the Shelf) — files
+- **Files sent to or from your phone** (only when you open "Phone" on the Shelf) — files
   go directly between your computer and your phone over your local network, never through the
   internet or the developer. The link works only for that session, which ends when you stop it,
   after 10 minutes without use, or when the app quits. The transfer is not encrypted, so use it
