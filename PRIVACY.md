@@ -1,6 +1,6 @@
 # Laptop Notch — Privacy Policy
 
-_Last updated: December 15, 2026_
+_Last updated: December 22, 2026_
 
 Laptop Notch ("the app") runs on your computer. It has **no accounts, no analytics, no ads and
 no tracking**, and the developer does not collect, receive or store any of your data.
@@ -34,6 +34,13 @@ Everything below is read and shown **on your device only** and is never sent to 
   when the connection or a VPN drops.
 - **Calendar** events from calendar links you add in Settings — used for meeting reminders.
 - **Files** you drop on the shelf — the app keeps a reference, not a copy elsewhere.
+- **Files sent to or from your phone** (Windows, only when you open "Phone" on the Shelf) — files
+  go directly between your computer and your phone over your local network, never through the
+  internet or the developer. The link works only for that session, which ends when you stop it,
+  after 10 minutes without use, or when the app quits. The transfer is not encrypted, so use it
+  only on networks you trust.
+- **Progress from apps** — titles and progress that programs on your computer send to the notch,
+  shown on your device only.
 - **System info** (battery, CPU, memory, sensors, volume, brightness), and which app uses the
   most CPU when the battery drains fast. "Mute from the notch" changes the mute state of your
   recording devices when you ask it to; the app never records audio.
@@ -61,7 +68,8 @@ Only to provide a feature you use, directly to these services:
   alerts are on.
 - **Updates** (non-Store versions) — the app checks this GitHub repository for a new version.
 
-These services have their own privacy policies. No other data leaves your device.
+These services have their own privacy policies. No other data leaves your device, except files you
+choose to send to your phone (see above).
 
 ## Children
 The app is not directed at children and collects no personal information from anyone.
